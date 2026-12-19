@@ -78,55 +78,6 @@
     });
   }
 
-  // Contact form: compose a mailto link (no backend required)
-  const form = document.getElementById('contact-form');
-  const note = document.getElementById('form-note');
-
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      const name = (form.elements['name'].value || '').trim();
-      const email = (form.elements['email'].value || '').trim();
-      const subjectInput = (form.elements['subject'].value || '').trim();
-      const message = (form.elements['message'].value || '').trim();
-
-      if (!name || !email || !message) {
-        showNote('Please fill in your name, email, and message.', 'error');
-        return;
-      }
-
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showNote('Please enter a valid email address.', 'error');
-        return;
-      }
-
-      const subject = subjectInput || 'Portfolio inquiry from ' + name;
-      const body = [
-        'Hi Sudarshan,',
-        '',
-        message,
-        '',
-        '—',
-        name,
-        email
-      ].join('\n');
-
-      const mailto = 'mailto:sudarshanpal1996@gmail.com'
-        + '?subject=' + encodeURIComponent(subject)
-        + '&body=' + encodeURIComponent(body);
-
-      // Provide feedback and open the user's mail client
-      showNote('Opening your email client...', 'success');
-      window.location.href = mailto;
-    });
-  }
-
-  function showNote(message, type) {
-    if (!note) return;
-    note.textContent = message;
-    note.className = 'form-note ' + (type || '');
-  }
 
   // Footer year
   const yearEl = document.getElementById('footer-year');
