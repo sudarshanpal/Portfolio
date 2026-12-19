@@ -1360,3 +1360,67 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ===========================
+   Mini cards (Education/Certs)
+   =========================== */
+.mini-card {
+  margin-top: 28px;
+  padding: 22px 22px;
+  background: rgba(17, 26, 46, 0.55);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.mini-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #dbe7fb;
+  margin-bottom: 14px;
+  letter-spacing: 0.01em;
+}
+
+.edu-list,
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edu-degree {
+  display: block;
+  font-size: 14px;
+  color: #d7e3f7;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.edu-school {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.cert-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.cert-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(94, 234, 212, 0.75);
+}

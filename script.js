@@ -103,7 +103,7 @@
 
       const subject = subjectInput || 'Portfolio inquiry from ' + name;
       const body = [
-        'Hi Avery,',
+        'Hi Sudarshan,',
         '',
         message,
         '',
@@ -112,7 +112,7 @@
         email
       ].join('\n');
 
-      const mailto = 'mailto:avery.chen.data@example.com'
+      const mailto = 'mailto:sudarshanpal1996@gmail.com'
         + '?subject=' + encodeURIComponent(subject)
         + '&body=' + encodeURIComponent(body);
 

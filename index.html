@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Avery Chen — Senior Data Engineer specializing in scalable data platforms, real-time pipelines, and analytics engineering.">
-  <title>Avery Chen | Senior Data Engineer</title>
+  <meta name="description" content="Sudarshan Pal — AVP-Data Engineer at Barclays specializing in AWS data platforms, real-time streaming, and cost-optimized data pipelines.">
+  <title>Sudarshan Pal | AVP-Data Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,8 +15,8 @@
   <header class="site-header" id="site-header">
     <nav class="nav container">
       <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-mark">AC</span>
-        <span class="brand-name">Avery Chen</span>
+        <span class="brand-mark">SP</span>
+        <span class="brand-name">Sudarshan Pal</span>
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -43,13 +43,14 @@
         <div class="hero-copy">
           <p class="eyebrow">
             <span class="eyebrow-line"></span>
-            Senior Data Engineer
+            AVP &mdash; Data Engineer at Barclays
           </p>
-          <h1>Building data platforms teams can <span class="text-accent">trust</span>.</h1>
+          <h1>Building scalable data platforms that <span class="text-accent">deliver impact</span>.</h1>
           <p class="hero-lead">
-            I'm Avery Chen, a data engineer specializing in scalable pipelines, modern analytics platforms,
-            and real-time data systems. I turn messy, fragmented data into reliable products that power
-            decisions, machine learning, and business growth.
+            I'm Sudarshan Pal, a Data Engineer with 6+ years of experience designing large-scale data pipelines,
+            ETL/ELT workflows, and cloud-native data platforms. I specialize in AWS data services, real-time
+            streaming, and performance optimization&mdash;turning complex data into reliable, cost-efficient systems
+            that power business decisions.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">View projects</a>
@@ -58,15 +59,15 @@
           <div class="hero-meta">
             <div class="meta-item">
               <span class="meta-label">Location</span>
-              <span class="meta-value">San Francisco, CA</span>
+              <span class="meta-value">India</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Current Role</span>
+              <span class="meta-value">AVP-Data Engineer, Barclays</span>
             </div>
             <div class="meta-item">
               <span class="meta-label">Focus</span>
-              <span class="meta-value">Data Platforms &amp; Analytics Engineering</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Availability</span>
-              <span class="meta-value"><span class="status-dot"></span>Open to opportunities</span>
+              <span class="meta-value"><span class="status-dot"></span>AWS Data Platforms &amp; Real-Time Systems</span>
             </div>
           </div>
         </div>
@@ -76,32 +77,38 @@
               <div class="panel-dots">
                 <span></span><span></span><span></span>
               </div>
-              <span class="panel-title">pipeline_health.sql</span>
+              <span class="panel-title">pipeline_optimization.py</span>
             </div>
             <div class="panel-body">
-              <pre class="code-block"><code><span class="c-key">SELECT</span>
-  pipeline_name,
-  <span class="c-fn">COUNT</span>(*) <span class="c-key">AS</span> runs,
-  <span class="c-fn">ROUND</span>(<span class="c-fn">AVG</span>(latency_sec), <span class="c-num">2</span>) <span class="c-key">AS</span> avg_latency,
-  <span class="c-fn">SUM</span>(<span class="c-key">CASE WHEN</span> status = <span class="c-str">'success'</span> <span class="c-key">THEN</span> <span class="c-num">1</span> <span class="c-key">ELSE</span> <span class="c-num">0</span> <span class="c-key">END</span>)
-    / <span class="c-fn">COUNT</span>(*) <span class="c-key">AS</span> success_rate
-<span class="c-key">FROM</span> observability.pipeline_runs
-<span class="c-key">WHERE</span> run_date &gt;= <span class="c-fn">CURRENT_DATE</span> - <span class="c-num">7</span>
-<span class="c-key">GROUP BY</span> <span class="c-num">1</span>
-<span class="c-key">ORDER BY</span> success_rate <span class="c-key">ASC</span>;</code></pre>
+              <pre class="code-block"><code><span class="c-key">def</span> <span class="c-fn">optimize_pipeline</span>(job_config):
+    <span class="c-str">"""Tune Glue/Spark jobs for cost &amp; performance."""</span>
+    metrics = collect_job_metrics(job_config)
+
+    optimized = apply_tuning(
+        partitioning=<span class="c-str">"adaptive"</span>,
+        file_format=<span class="c-str">"iceberg"</span>,
+        shuffle_partitions=metrics.optimal_partitions,
+    )
+
+    report = {
+        <span class="c-str">"cost_reduction"</span>: <span class="c-str">"60%"</span>,
+        <span class="c-str">"yearly_savings"</span>: <span class="c-str">"$50K"</span>,
+        <span class="c-str">"status"</span>: <span class="c-str">"optimized"</span>,
+    }
+    <span class="c-key">return</span> optimized, report</code></pre>
             </div>
             <div class="panel-footer">
               <div class="stat-pill">
-                <span class="stat-value">99.9%</span>
-                <span class="stat-label">pipeline reliability</span>
+                <span class="stat-value">6+</span>
+                <span class="stat-label">years of experience</span>
               </div>
               <div class="stat-pill">
-                <span class="stat-value">2TB+</span>
-                <span class="stat-label">data processed daily</span>
+                <span class="stat-value">60%</span>
+                <span class="stat-label">avg. cost reduction</span>
               </div>
               <div class="stat-pill">
-                <span class="stat-value">120+</span>
-                <span class="stat-label">models in production</span>
+                <span class="stat-value">$50K</span>
+                <span class="stat-label">yearly savings delivered</span>
               </div>
             </div>
           </div>
@@ -119,51 +126,50 @@
         <div class="section-grid">
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow-line"></span>About</p>
-            <h2>Engineering data systems that scale with the business.</h2>
+            <h2>Engineering data systems that are scalable, reliable, and cost-efficient.</h2>
           </div>
           <div class="section-content">
             <p class="lead-text">
-              I’m a data engineer with 7+ years of experience designing and operating data infrastructure
-              for fast-growing products. My work sits at the intersection of software engineering,
-              analytics, and platform thinking.
+              I'm a Data Engineer with over 6 years of experience building large-scale data pipelines,
+              ETL/ELT processes, and data platform solutions across fintech, analytics, and enterprise domains.
             </p>
             <p>
-              I specialize in building end-to-end data ecosystems—from ingestion and transformation to
-              modeling, observability, and self-serve analytics. I care deeply about data quality,
-              developer experience, and creating systems that are not only performant but also easy for
-              teams to understand and trust.
+              Currently, I work as an <strong style="color:#e8eefc;">AVP-Data Engineer at Barclays</strong>, where I focus on building
+              and optimizing cloud-native data solutions on AWS. My work spans real-time streaming, data migrations,
+              governance frameworks, and cost optimization&mdash;helping teams get trusted data faster while keeping
+              platform spend under control.
             </p>
             <p>
-              Whether it’s migrating a legacy warehouse to a modern lakehouse, designing a real-time
-              event pipeline, or defining the metrics layer that aligns an organization, I focus on
-              pragmatic solutions that deliver measurable impact.
+              I bring a strong foundation in Python, SQL, and Spark, along with hands-on experience across AWS services
+              like Glue, Flink, Athena, DynamoDB, Lambda, CloudWatch, SageMaker AI, and Bedrock. I enjoy solving practical
+              data problems: making pipelines faster, making data trustworthy, and making platforms easier to operate.
             </p>
             <div class="about-highlights">
-              <div class="highlight">
-                <div class="highlight-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-                </div>
-                <div>
-                  <h3>Reliable by design</h3>
-                  <p>Built-in testing, monitoring, and SLAs so stakeholders can depend on the numbers.</p>
-                </div>
-              </div>
               <div class="highlight">
                 <div class="highlight-icon">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </div>
                 <div>
-                  <h3>Performance-minded</h3>
-                  <p>Efficient models and pipelines that balance cost, latency, and scalability.</p>
+                  <h3>Performance &amp; cost focused</h3>
+                  <p>Optimized Glue/Spark workloads to cut costs by ~60%, delivering $50K+ in yearly savings.</p>
                 </div>
               </div>
               <div class="highlight">
                 <div class="highlight-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 20v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm14 10v-2a4 4 0 0 0-3-3.87M16 2.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
                 </div>
                 <div>
-                  <h3>Business-aligned</h3>
-                  <p>Data products shaped around real decisions, not just technical elegance.</p>
+                  <h3>End-to-end ownership</h3>
+                  <p>From ingestion and migration to quality, observability, and real-time delivery for downstream reports.</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <div class="highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-5m-9 9h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h3>Quality you can trust</h3>
+                  <p>Built data quality and migration frameworks that make data reliable, auditable, and ready for use.</p>
                 </div>
               </div>
             </div>
@@ -177,24 +183,55 @@
         <div class="section-header-row">
           <div>
             <p class="eyebrow"><span class="eyebrow-line"></span>Expertise</p>
-            <h2>A full-stack data engineering toolkit.</h2>
+            <h2>A practical toolkit for modern data engineering.</h2>
           </div>
-          <p class="section-lead">From raw ingestion to trusted metrics, I build the layers that make data useful.</p>
+          <p class="section-lead">Hands-on experience building, optimizing, and operating data systems on AWS and beyond.</p>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
             <div class="skill-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15a4 4 0 0 0 4 4h9a5 5 0 1 0-.1-10A5.002 5.002 0 0 0 7.04 7.7 4 4 0 0 0 3 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>AWS Data Services</h3>
+            <p>Designing and operating cloud-native data solutions using core AWS services for ingestion, processing, storage, and monitoring.</p>
+            <ul class="tag-list">
+              <li>AWS Glue</li>
+              <li>Athena</li>
+              <li>DynamoDB</li>
+              <li>Lambda</li>
+              <li>CloudWatch</li>
+              <li>S3</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Real-Time Streaming</h3>
+            <p>Building streaming applications that process data in real time to power timely downstream reporting and business actions.</p>
+            <ul class="tag-list">
+              <li>Apache Flink</li>
+              <li>Spark Streaming</li>
+              <li>Real-time Pipelines</li>
+              <li>Event Processing</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M3 12h18M7 7l10 10M17 7 7 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
             </div>
-            <h3>Data Pipeline Engineering</h3>
-            <p>Designing robust batch and streaming pipelines with clear ownership, idempotency, and observability built in.</p>
+            <h3>Data Pipeline &amp; ETL/ELT</h3>
+            <p>Developing scalable batch and streaming pipelines with robust transformations, orchestration, and performance tuning.</p>
             <ul class="tag-list">
-              <li>Apache Spark</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>PySpark</li>
+              <li>Spark SQL</li>
+              <li>ETL/ELT</li>
               <li>Airflow</li>
-              <li>dbt</li>
-              <li>Kafka</li>
-              <li>Fivetran</li>
             </ul>
           </div>
 
@@ -202,44 +239,15 @@
             <div class="skill-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M5 6v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6" stroke="currentColor" stroke-width="1.6"/><path d="M5 12v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6" stroke="currentColor" stroke-width="1.6"/></svg>
             </div>
-            <h3>Data Warehousing &amp; Modeling</h3>
-            <p>Building scalable warehouse architectures and clean dimensional models that serve analytics and AI workloads.</p>
+            <h3>Data Platforms &amp; Migration</h3>
+            <p>Migrating and modernizing data platforms, including Hive-to-Iceberg migrations and warehouse/data lake improvements.</p>
             <ul class="tag-list">
-              <li>Snowflake</li>
-              <li>BigQuery</li>
-              <li>Redshift</li>
-              <li>Dimensional Modeling</li>
-              <li>Data Vault</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19h16M6 16V9m6 7V5m6 11v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Analytics Engineering</h3>
-            <p>Creating trusted metrics layers and self-serve data products that help teams move fast without second-guessing the numbers.</p>
-            <ul class="tag-list">
-              <li>dbt</li>
-              <li>Looker</li>
-              <li>Semantic Layers</li>
-              <li>Metrics Design</li>
-              <li>Data Contracts</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15a4 4 0 0 0 4 4h9a5 5 0 1 0-.1-10A5.002 5.002 0 0 0 7.04 7.7 4 4 0 0 0 3 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Cloud &amp; Platform</h3>
-            <p>Architecting cost-aware, secure data platforms on modern cloud infrastructure with infrastructure-as-code practices.</p>
-            <ul class="tag-list">
-              <li>AWS</li>
-              <li>GCP</li>
-              <li>Terraform</li>
-              <li>Docker</li>
-              <li>Kubernetes</li>
+              <li>Apache Iceberg</li>
+              <li>Hive</li>
+              <li>Data Lake</li>
+              <li>Data Modeling</li>
+              <li>Azure Databricks</li>
+              <li>ADLS</li>
             </ul>
           </div>
 
@@ -247,29 +255,28 @@
             <div class="skill-card-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-5m-9 9h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <h3>Data Quality &amp; Observability</h3>
-            <p>Implementing testing, lineage, and monitoring so data issues are caught before they reach stakeholders.</p>
+            <h3>Data Quality &amp; Governance</h3>
+            <p>Creating frameworks that ensure data is accurate, consistent, and observable across pipelines and consumption layers.</p>
             <ul class="tag-list">
-              <li>Great Expectations</li>
-              <li>Monte Carlo</li>
-              <li>Data Lineage</li>
-              <li>SLAs / SLOs</li>
-              <li>Alerting</li>
+              <li>Data Quality Framework</li>
+              <li>Validation Rules</li>
+              <li>Monitoring</li>
+              <li>CloudWatch</li>
+              <li>Data Reliability</li>
             </ul>
           </div>
 
           <div class="skill-card">
             <div class="skill-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9l-3 3 3 3m8-6 3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2Z" stroke="currentColor" stroke-width="1.6"/><path d="M9 21h6M10 17v4m4-4v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
             </div>
-            <h3>Languages &amp; Tooling</h3>
-            <p>Writing clean, maintainable code and automation that makes data workflows reproducible and easy to operate.</p>
+            <h3>AI &amp; ML Enablement</h3>
+            <p>Supporting AI workloads on AWS with practical engineering around model usage, cost visibility, and data readiness.</p>
             <ul class="tag-list">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Scala</li>
-              <li>Git</li>
-              <li>CI/CD</li>
+              <li>Amazon Bedrock</li>
+              <li>SageMaker AI</li>
+              <li>Token Usage Tracking</li>
+              <li>AI Cost Monitoring</li>
             </ul>
           </div>
         </div>
@@ -282,12 +289,42 @@
         <div class="section-header-row">
           <div>
             <p class="eyebrow"><span class="eyebrow-line"></span>Selected Projects</p>
-            <h2>Work that delivers measurable impact.</h2>
+            <h2>Projects that improved performance, trust, and cost.</h2>
           </div>
-          <p class="section-lead">A few examples of data problems I've solved end-to-end.</p>
+          <p class="section-lead">A snapshot of high-impact work across optimization, migration, governance, and real-time data.</p>
         </div>
 
         <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <p class="project-label">Cost Optimization</p>
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <h3>Glue &amp; Spark Pipeline Optimization</h3>
+            <p class="project-desc">
+              Optimized AWS Glue and Spark workloads by tuning job configurations, improving data processing patterns,
+              and reducing unnecessary compute usage. The initiative significantly lowered platform spend while maintaining performance.
+            </p>
+            <div class="project-impact">
+              <div class="impact-item">
+                <span class="impact-value">~60%</span>
+                <span class="impact-label">average cost reduction</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-value">$50K</span>
+                <span class="impact-label">yearly savings</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li>AWS Glue</li>
+              <li>Apache Spark</li>
+              <li>PySpark</li>
+              <li>Performance Tuning</li>
+            </ul>
+          </article>
+
           <article class="project-card">
             <div class="project-top">
               <p class="project-label">Platform Modernization</p>
@@ -295,26 +332,116 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </div>
             </div>
-            <h3>Real-Time Customer 360 Platform</h3>
+            <h3>Hive to Apache Iceberg Migration</h3>
             <p class="project-desc">
-              Designed a streaming data platform that unified product, support, and billing events into a single
-              customer view. Enabled near-real-time personalization and reduced data freshness from 24 hours to under 5 minutes.
+              Migrated data from Hive tables to Apache Iceberg to improve table management, reliability, and query performance.
+              Enabled a more scalable and maintainable lakehouse-style data foundation for analytics workloads.
             </p>
             <div class="project-impact">
               <div class="impact-item">
-                <span class="impact-value">&lt;5 min</span>
-                <span class="impact-label">data freshness</span>
+                <span class="impact-value">Modern</span>
+                <span class="impact-label">table format</span>
               </div>
               <div class="impact-item">
-                <span class="impact-value">15+</span>
-                <span class="impact-label">sources unified</span>
+                <span class="impact-value">Scalable</span>
+                <span class="impact-label">data foundation</span>
               </div>
             </div>
             <ul class="tag-list">
-              <li>Kafka</li>
+              <li>Hive</li>
+              <li>Apache Iceberg</li>
+              <li>Data Migration</li>
+              <li>AWS</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <p class="project-label">Data Governance</p>
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <h3>Data Migration, Quality &amp; Optimization Frameworks</h3>
+            <p class="project-desc">
+              Built reusable frameworks to standardize data migration, enforce data quality checks, and guide optimization practices.
+              Improved consistency across pipelines and reduced manual effort for recurring engineering tasks.
+            </p>
+            <div class="project-impact">
+              <div class="impact-item">
+                <span class="impact-value">Reusable</span>
+                <span class="impact-label">frameworks</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-value">Higher</span>
+                <span class="impact-label">data trust</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li>Data Quality</li>
+              <li>Migration</li>
+              <li>Optimization</li>
+              <li>Automation</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <p class="project-label">AI Cost Visibility</p>
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <h3>Bedrock Token Usage Tracking</h3>
+            <p class="project-desc">
+              Implemented tracking for Amazon Bedrock token usage across AI use cases to provide visibility into consumption patterns.
+              Helped teams understand usage and confirm AI spend stayed within budget expectations.
+            </p>
+            <div class="project-impact">
+              <div class="impact-item">
+                <span class="impact-value">Clear</span>
+                <span class="impact-label">usage visibility</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-value">Controlled</span>
+                <span class="impact-label">AI budget</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li>Amazon Bedrock</li>
+              <li>AWS</li>
+              <li>Monitoring</li>
+              <li>Cost Governance</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <p class="project-label">Real-Time Data</p>
+              <div class="project-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <h3>Spark Streaming &amp; Flink Applications</h3>
+            <p class="project-desc">
+              Developed Spark Streaming and Apache Flink applications to process real-time data and support faster downstream reporting.
+              Improved data freshness and enabled more timely business insights.
+            </p>
+            <div class="project-impact">
+              <div class="impact-item">
+                <span class="impact-value">Real-time</span>
+                <span class="impact-label">data processing</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-value">Faster</span>
+                <span class="impact-label">downstream reports</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li>Apache Flink</li>
               <li>Spark Streaming</li>
-              <li>Snowflake</li>
-              <li>dbt</li>
+              <li>AWS</li>
+              <li>Real-Time Analytics</li>
             </ul>
           </article>
 
@@ -325,56 +452,26 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </div>
             </div>
-            <h3>Modern Metrics Layer &amp; Warehouse Migration</h3>
+            <h3>Automated Stockout &amp; Data Pipeline Systems</h3>
             <p class="project-desc">
-              Led the migration from a legacy warehouse to BigQuery with a dbt-based transformation layer.
-              Standardized core business metrics, eliminating conflicting reports and cutting analytics turnaround time.
+              Built automated pipelines integrating SAP, Vertica, SQL Server, and manual inputs to deliver accurate stockout reporting.
+              Improved stockout accuracy by 90% and boosted pipeline efficiency by 30% using Databricks Spark.
             </p>
             <div class="project-impact">
               <div class="impact-item">
-                <span class="impact-value">40%</span>
-                <span class="impact-label">faster reporting</span>
+                <span class="impact-value">90%</span>
+                <span class="impact-label">stockout accuracy</span>
               </div>
               <div class="impact-item">
-                <span class="impact-value">1</span>
-                <span class="impact-label">source of truth</span>
+                <span class="impact-value">30%</span>
+                <span class="impact-label">pipeline efficiency gain</span>
               </div>
             </div>
             <ul class="tag-list">
-              <li>BigQuery</li>
-              <li>dbt</li>
-              <li>Airflow</li>
-              <li>Looker</li>
-            </ul>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <p class="project-label">Data Quality</p>
-              <div class="project-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-            </div>
-            <h3>Data Quality &amp; Observability Framework</h3>
-            <p class="project-desc">
-              Built an end-to-end data observability framework with automated testing, freshness checks, lineage,
-              and incident alerting. Dramatically improved trust in data across product and finance teams.
-            </p>
-            <div class="project-impact">
-              <div class="impact-item">
-                <span class="impact-value">70%</span>
-                <span class="impact-label">fewer data incidents</span>
-              </div>
-              <div class="impact-item">
-                <span class="impact-value">120+</span>
-                <span class="impact-label">monitored models</span>
-              </div>
-            </div>
-            <ul class="tag-list">
-              <li>Great Expectations</li>
-              <li>dbt tests</li>
-              <li>Python</li>
-              <li>Slack Alerts</li>
+              <li>Databricks</li>
+              <li>PySpark</li>
+              <li>SQL</li>
+              <li>ETL Pipelines</li>
             </ul>
           </article>
         </div>
@@ -386,53 +483,112 @@
         <div class="section-grid">
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow-line"></span>Experience</p>
-            <h2>A track record of building data foundations.</h2>
-            <p class="section-lead left">I've helped teams move from fragmented data to reliable, decision-ready platforms.</p>
+            <h2>Professional experience across data engineering &amp; analytics.</h2>
+            <p class="section-lead left">A progression from analytics to building scalable, production-grade data platforms.</p>
+
+            <div class="mini-card">
+              <h3 class="mini-card-title">Education</h3>
+              <ul class="edu-list">
+                <li>
+                  <span class="edu-degree">PG Program, Data Science &amp; Business Analytics</span>
+                  <span class="edu-school">University of Texas at Austin (2021–2022)</span>
+                </li>
+                <li>
+                  <span class="edu-degree">M.Sc Statistics</span>
+                  <span class="edu-school">Panjab University, Chandigarh (2017–2019)</span>
+                </li>
+                <li>
+                  <span class="edu-degree">B.Sc (Hons) Mathematics</span>
+                  <span class="edu-school">University of Delhi (2014–2017)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mini-card">
+              <h3 class="mini-card-title">Certifications</h3>
+              <ul class="cert-list">
+                <li>Microsoft Certified: Azure Data Fundamentals</li>
+                <li>Databricks Certified: Data Engineer Associate</li>
+              </ul>
+            </div>
           </div>
+
           <div class="section-content">
             <div class="timeline">
               <article class="timeline-item">
                 <div class="timeline-marker" aria-hidden="true"></div>
                 <div class="timeline-meta">
-                  <span class="timeline-period">2022 — Present</span>
+                  <span class="timeline-period">Present</span>
                   <span class="timeline-type">Full-time</span>
                 </div>
-                <h3>Senior Data Engineer</h3>
-                <p class="timeline-company">NovaCommerce</p>
+                <h3>AVP-Data Engineer</h3>
+                <p class="timeline-company">Barclays</p>
                 <ul class="timeline-points">
-                  <li>Own the core data platform powering analytics, experimentation, and ML features for a high-growth product.</li>
-                  <li>Designed a lakehouse architecture that reduced data processing costs by 30% while improving query performance.</li>
-                  <li>Built a standardized dbt modeling framework adopted across 4 data domains.</li>
+                  <li>Building and optimizing AWS-based data solutions using Glue, Spark Streaming, Flink, Athena, Lambda, DynamoDB, and CloudWatch.</li>
+                  <li>Led Glue/Spark optimization initiatives that reduced costs by an average of ~60%, resulting in ~$50K yearly savings.</li>
+                  <li>Migrated data from Hive to Apache Iceberg to improve scalability, reliability, and table management.</li>
+                  <li>Developed reusable frameworks: a data migration framework, a data quality framework, and an optimization framework to standardize engineering practices.</li>
+                  <li>Implemented Amazon Bedrock token usage tracking for AI use cases and built real-time streaming apps for downstream reporting.</li>
                 </ul>
               </article>
 
               <article class="timeline-item">
                 <div class="timeline-marker" aria-hidden="true"></div>
                 <div class="timeline-meta">
-                  <span class="timeline-period">2019 — 2022</span>
+                  <span class="timeline-period">May 2024 &mdash; Present</span>
                   <span class="timeline-type">Full-time</span>
                 </div>
-                <h3>Data Engineer</h3>
-                <p class="timeline-company">Luma Analytics</p>
+                <h3>Data Engineer (Analytics Consultant)</h3>
+                <p class="timeline-company">Quantzig Analytics Pvt Ltd.</p>
                 <ul class="timeline-points">
-                  <li>Built and maintained batch and near-real-time pipelines ingesting data from 20+ internal and third-party sources.</li>
-                  <li>Partnered with analytics and product teams to define trusted KPI models and self-serve datasets.</li>
-                  <li>Introduced automated data quality checks that cut downstream reporting incidents by over half.</li>
+                  <li>Developed an automated stockout system for Mexico distribution centers and beer SKUs, improving stockout accuracy by 90%.</li>
+                  <li>Integrated inventory, demand, deployment, production, and distribution data from SAP, Vertica, SQL Server, and manual sources.</li>
+                  <li>Processed multi-format data (JSON, Parquet, CSV, XLSX) and optimized transformations with Databricks Spark, improving pipeline efficiency by 30%.</li>
                 </ul>
               </article>
 
               <article class="timeline-item">
                 <div class="timeline-marker" aria-hidden="true"></div>
                 <div class="timeline-meta">
-                  <span class="timeline-period">2017 — 2019</span>
+                  <span class="timeline-period">May 2022 &mdash; Apr 2024</span>
                   <span class="timeline-type">Full-time</span>
                 </div>
-                <h3>Analytics Engineer / BI Developer</h3>
-                <p class="timeline-company">Brightline Solutions</p>
+                <h3>Senior Data Analyst</h3>
+                <p class="timeline-company">Prometric</p>
                 <ul class="timeline-points">
-                  <li>Developed SQL transformations and dashboards that supported finance, operations, and growth reporting.</li>
-                  <li>Migrated manual reporting workflows into automated, version-controlled data pipelines.</li>
-                  <li>Built a foundation in data modeling, stakeholder collaboration, and business-facing analytics.</li>
+                  <li>Built data pipelines transforming raw data into structured formats, improving data accessibility and efficiency by 30%.</li>
+                  <li>Automated pipelines using Azure Data Factory and Azure Databricks, reducing manual intervention by 50%.</li>
+                  <li>Migrated 20+ TB of data from Hadoop to Microsoft Azure Cloud.</li>
+                  <li>Optimized SQL queries across large datasets, reducing query response time by 40%.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-period">May 2021 &mdash; May 2022</span>
+                  <span class="timeline-type">Full-time</span>
+                </div>
+                <h3>Data Analyst</h3>
+                <p class="timeline-company">Decimal Technologies</p>
+                <ul class="timeline-points">
+                  <li>Developed a fully automated payout and incentive management system with scalable data pipelines for accurate reporting.</li>
+                  <li>Built ETL workflows using Talend, SQL, and Excel to process and analyze large datasets with strong data integrity.</li>
+                  <li>Performed EDA, defined KPIs, and supported end-to-end client deployments across multiple banking channels.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-period">Jun 2019 &mdash; May 2021</span>
+                  <span class="timeline-type">Full-time</span>
+                </div>
+                <h3>SME - Statistics</h3>
+                <p class="timeline-company">Chegg Inc</p>
+                <ul class="timeline-points">
+                  <li>Applied statistical methods and R programming to analyze learning outcomes and user engagement patterns.</li>
+                  <li>Delivered data-driven insights by identifying significant correlations and performance trends.</li>
                 </ul>
               </article>
             </div>
@@ -441,35 +597,35 @@
       </div>
     </section>
 
-    <!-- Philosophy / Principles -->
+    <!-- Principles -->
     <section class="section" id="principles">
       <div class="container">
         <div class="section-header-row">
           <div>
             <p class="eyebrow"><span class="eyebrow-line"></span>How I Work</p>
-            <h2>Principles behind reliable data systems.</h2>
+            <h2>Principles I bring to every data project.</h2>
           </div>
         </div>
         <div class="principles-grid">
           <div class="principle">
             <span class="principle-num">01</span>
-            <h3>Trust is the product</h3>
-            <p>A pipeline isn't done when it runs—it's done when people trust the data it produces.</p>
+            <h3>Build for trust</h3>
+            <p>Reliable data is the foundation. I prioritize quality checks, validation, and observability from the start.</p>
           </div>
           <div class="principle">
             <span class="principle-num">02</span>
-            <h3>Simple scales better</h3>
-            <p>The best architecture is the simplest one that meets the need today and can evolve tomorrow.</p>
+            <h3>Optimize for value</h3>
+            <p>Great pipelines are not just fast&mdash;they're cost-aware and aligned with real business outcomes.</p>
           </div>
           <div class="principle">
             <span class="principle-num">03</span>
-            <h3>Build for the humans</h3>
-            <p>Clear naming, documentation, and ownership make data platforms usable long after launch.</p>
+            <h3>Design for scale</h3>
+            <p>Solutions should handle growth in data volume, users, and complexity without constant rework.</p>
           </div>
           <div class="principle">
             <span class="principle-num">04</span>
-            <h3>Measure what matters</h3>
-            <p>Good data work ties directly to business outcomes—cost, speed, quality, and better decisions.</p>
+            <h3>Keep it practical</h3>
+            <p>I favor clear, maintainable systems that teams can operate confidently in production.</p>
           </div>
         </div>
       </div>
@@ -481,39 +637,48 @@
         <div class="contact-grid">
           <div class="contact-copy">
             <p class="eyebrow"><span class="eyebrow-line"></span>Contact</p>
-            <h2>Let's build something reliable together.</h2>
+            <h2>Let&rsquo;s connect.</h2>
             <p class="lead-text">
-              I'm open to senior data engineering roles, platform consulting, and conversations about
-              building better data systems. If you have a challenging data problem, I'd love to hear about it.
+              I'm open to data engineering opportunities, collaborations, and conversations around AWS data platforms,
+              real-time systems, and cost-efficient data architecture.
             </p>
             <div class="contact-details">
-              <a class="contact-detail" href="mailto:avery.chen.data@example.com">
+              <a class="contact-detail" href="mailto:sudarshanpal1996@gmail.com">
                 <span class="contact-detail-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m22 7-9.4 6.5a1 1 0 0 1-1.2 0L2 7" stroke="currentColor" stroke-width="1.6"/></svg>
                 </span>
                 <span>
                   <span class="contact-detail-label">Email</span>
-                  <span class="contact-detail-value">avery.chen.data@example.com</span>
+                  <span class="contact-detail-value">sudarshanpal1996@gmail.com</span>
                 </span>
               </a>
-              <a class="contact-detail" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+              <a class="contact-detail" href="https://www.linkedin.com/in/sudarshan-pal-79353a151" target="_blank" rel="noopener noreferrer">
                 <span class="contact-detail-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9v9M6 6v.01M10 18v-5.5c0-1.5 1-2.5 2.5-2.5S15 11 15 12.5V18M10 9v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
                 </span>
                 <span>
                   <span class="contact-detail-label">LinkedIn</span>
-                  <span class="contact-detail-value">linkedin.com/in/averychen-data</span>
+                  <span class="contact-detail-value">linkedin.com/in/sudarshan-pal-79353a151</span>
                 </span>
               </a>
-              <a class="contact-detail" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+              <a class="contact-detail" href="https://github.com/sudarshanpal" target="_blank" rel="noopener noreferrer">
                 <span class="contact-detail-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5-3m10 6v-3.9c0-1.1.1-1.5-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S16.7 3.4 15 4.5a13.4 13.4 0 0 0-6 0C7.3 3.4 6.4 3.7 6.4 3.7a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 5 10c0 4.6 2.7 5.7 5.5 6-.6.5-.6 1.2-.5 2V22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </span>
                 <span>
                   <span class="contact-detail-label">GitHub</span>
-                  <span class="contact-detail-value">github.com/averychen-data</span>
+                  <span class="contact-detail-value">github.com/sudarshanpal</span>
                 </span>
               </a>
+              <div class="contact-detail">
+                <span class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.14 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>
+                  <span class="contact-detail-label">Phone</span>
+                  <span class="contact-detail-value">+91-9027062506</span>
+                </span>
+              </div>
             </div>
           </div>
 
@@ -535,7 +700,7 @@
               </label>
               <label class="field">
                 <span class="field-label">Message</span>
-                <textarea name="message" rows="5" placeholder="Tell me about your project or role..." required></textarea>
+                <textarea name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
               </label>
               <button type="submit" class="btn btn-primary btn-full">Send message</button>
               <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
@@ -550,21 +715,21 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark">AC</span>
+        <span class="brand-mark">SP</span>
         <div>
-          <p class="footer-name">Avery Chen</p>
-          <p class="footer-role">Senior Data Engineer</p>
+          <p class="footer-name">Sudarshan Pal</p>
+          <p class="footer-role">AVP-Data Engineer | Barclays</p>
         </div>
       </div>
-      <p class="footer-copy">&copy; <span id="footer-year"></span> Avery Chen. Crafted with care for clean data.</p>
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Sudarshan Pal. Built for clarity, scale, and impact.</p>
       <div class="footer-links">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/in/sudarshan-pal-79353a151" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9v9M6 6v.01M10 18v-5.5c0-1.5 1-2.5 2.5-2.5S15 11 15 12.5V18M10 9v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
         </a>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <a href="https://github.com/sudarshanpal" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5-3m10 6v-3.9c0-1.1.1-1.5-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S16.7 3.4 15 4.5a13.4 13.4 0 0 0-6 0C7.3 3.4 6.4 3.7 6.4 3.7a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 5 10c0 4.6 2.7 5.7 5.5 6-.6.5-.6 1.2-.5 2V22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a href="mailto:avery.chen.data@example.com" aria-label="Email">
+        <a href="mailto:sudarshanpal1996@gmail.com" aria-label="Email">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m22 7-9.4 6.5a1 1 0 0 1-1.2 0L2 7" stroke="currentColor" stroke-width="1.6"/></svg>
         </a>
       </div>
